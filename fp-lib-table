@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "RM27") (type "KiCad") (uri "E:/RM/Hardware/Powercontrol_power_V0.0.1/RM27.pretty") (options "") (descr ""))
+)
