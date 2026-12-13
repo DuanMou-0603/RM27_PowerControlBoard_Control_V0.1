@@ -5107,6 +5107,129 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mechanical:MountingHole_Pad"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole_Pad"
+				(at 0 4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole with connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*Pad*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_0_1"
+				(circle
+					(center 0 1.27)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_1_1"
+				(pin input line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Power_Protection:NUP2105L"
 			(pin_names
 				(hide yes)
@@ -7680,6 +7803,12 @@
 		(uuid "30e17482-9c50-44d1-96a6-7b338c2251a0")
 	)
 	(junction
+		(at 238.76 266.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "31d37743-ccd7-4a09-b460-962015d4e59f")
+	)
+	(junction
 		(at 205.74 161.29)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7836,6 +7965,12 @@
 		(uuid "753e6ce3-1abd-4123-8030-fbe6ece6920f")
 	)
 	(junction
+		(at 241.3 266.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "86c8c023-4f50-4617-8e24-7bd4a13cf729")
+	)
+	(junction
 		(at 182.88 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7900,6 +8035,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a28ee34b-515a-4886-bf4b-64750b87a417")
+	)
+	(junction
+		(at 234.95 266.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ae27cd43-9943-4ddf-9358-6f54cf3eda42")
 	)
 	(junction
 		(at 102.87 259.08)
@@ -9459,6 +9600,16 @@
 	)
 	(wire
 		(pts
+			(xy 228.6 266.7) (xy 234.95 266.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68bd65d1-743e-411a-85b0-256eee5a6c93")
+	)
+	(wire
+		(pts
 			(xy 187.96 49.53) (xy 182.88 49.53)
 		)
 		(stroke
@@ -9626,6 +9777,16 @@
 			(type default)
 		)
 		(uuid "70b667cb-18cb-4044-94d5-e7ab230fe5c4")
+	)
+	(wire
+		(pts
+			(xy 241.3 266.7) (xy 247.65 266.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70c764df-148e-4a13-af35-02c80e2a2069")
 	)
 	(wire
 		(pts
@@ -10409,6 +10570,16 @@
 	)
 	(wire
 		(pts
+			(xy 238.76 266.7) (xy 238.76 267.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2d19e80-f790-402c-9f9d-a9c41a725477")
+	)
+	(wire
+		(pts
 			(xy 57.15 116.84) (xy 76.2 116.84)
 		)
 		(stroke
@@ -10849,16 +11020,6 @@
 	)
 	(wire
 		(pts
-			(xy 311.15 224.79) (xy 320.04 224.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bf243d88-bb3e-4a5a-b4df-95202ed487e3")
-	)
-	(wire
-		(pts
 			(xy 76.2 259.08) (xy 76.2 260.35)
 		)
 		(stroke
@@ -11059,16 +11220,6 @@
 	)
 	(wire
 		(pts
-			(xy 311.15 227.33) (xy 320.04 227.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7c0345d-3395-44db-b3e3-fe27c3ab5cef")
-	)
-	(wire
-		(pts
 			(xy 284.48 218.44) (xy 284.48 220.98)
 		)
 		(stroke
@@ -11266,6 +11417,16 @@
 			(type default)
 		)
 		(uuid "d19e093e-1935-43e5-918a-dd1bb7499665")
+	)
+	(wire
+		(pts
+			(xy 238.76 266.7) (xy 241.3 266.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d23584e4-317f-44ea-a8b7-fe81aa6a230c")
 	)
 	(wire
 		(pts
@@ -11556,6 +11717,16 @@
 			(type default)
 		)
 		(uuid "e0d4502f-eeb1-4f43-9dae-d3c857dcabee")
+	)
+	(wire
+		(pts
+			(xy 234.95 266.7) (xy 238.76 266.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e378b522-ba4e-4f7c-abd3-45da35bcc479")
 	)
 	(wire
 		(pts
@@ -12687,16 +12858,6 @@
 		)
 		(uuid "e9dadc0b-bf09-469d-9eb7-0e5acdb7b3f8")
 	)
-	(label "CAN3_H"
-		(at 311.15 227.33 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ea47a15a-ec92-4f71-b3ff-902f98986e5b")
-	)
 	(label "COMP3_INP"
 		(at 196.85 66.04 0)
 		(effects
@@ -12726,16 +12887,6 @@
 			(justify left bottom)
 		)
 		(uuid "ed93049e-2f91-4f59-8428-3a3ea35fb2d8")
-	)
-	(label "CAN3_L"
-		(at 311.15 224.79 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "edb1b52c-5129-482d-9192-669888ac7562")
 	)
 	(label "TIM2_CH3"
 		(at 90.17 162.56 0)
@@ -16285,6 +16436,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 228.6 264.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "28217b2a-04b6-4213-b87e-e75bdce444ed")
+		(property "Reference" "H1"
+			(at 231.14 261.6199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 231.14 264.1599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 228.6 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 228.6 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "36136dec-7969-4db5-a982-5dff5ade7071")
+		)
+		(instances
+			(project "PowerControl_control_V0.0.1"
+				(path "/fdc4fe23-b2b8-4f72-9e43-96450059975e"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 69.85 265.43 0)
 		(unit 1)
@@ -16357,6 +16587,85 @@
 			(project "PowerControl_control_V0.0.1"
 				(path "/fdc4fe23-b2b8-4f72-9e43-96450059975e"
 					(reference "#PWR089")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 241.3 264.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "29e7d461-3371-401c-87fe-e55438451b9d")
+		(property "Reference" "H3"
+			(at 243.84 261.6199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 243.84 264.1599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 241.3 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 241.3 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "36136dec-7969-4db5-a982-5dff5ade7071")
+		)
+		(instances
+			(project "PowerControl_control_V0.0.1"
+				(path "/fdc4fe23-b2b8-4f72-9e43-96450059975e"
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -20418,6 +20727,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 234.95 264.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "625f07af-d613-477d-ad3e-9c2b22c34422")
+		(property "Reference" "H2"
+			(at 237.49 261.6199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 237.49 264.1599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 234.95 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 234.95 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "36136dec-7969-4db5-a982-5dff5ade7071")
+		)
+		(instances
+			(project "PowerControl_control_V0.0.1"
+				(path "/fdc4fe23-b2b8-4f72-9e43-96450059975e"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "MCU_ST_STM32G4:STM32G474CBTx")
 		(at 93.98 83.82 0)
 		(unit 1)
@@ -22653,6 +23041,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 247.65 264.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8014b8db-5aae-46d7-b827-29d62028af54")
+		(property "Reference" "H4"
+			(at 250.19 261.6199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 250.19 264.1599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 247.65 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 247.65 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 247.65 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "36136dec-7969-4db5-a982-5dff5ade7071")
+		)
+		(instances
+			(project "PowerControl_control_V0.0.1"
+				(path "/fdc4fe23-b2b8-4f72-9e43-96450059975e"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 153.67 193.04 0)
 		(unit 1)
@@ -24347,6 +24814,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 238.76 267.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "999775a5-7e6b-4272-8666-cfc371204a67")
+		(property "Reference" "#PWR05"
+			(at 238.76 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 238.76 273.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 238.76 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 238.76 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 238.76 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bca28ff4-6f1d-4458-b24f-9a763c69122f")
+		)
+		(instances
+			(project "PowerControl_control_V0.0.1"
+				(path "/fdc4fe23-b2b8-4f72-9e43-96450059975e"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 381 212.09 270)
 		(unit 1)
@@ -24420,90 +24965,6 @@
 			(project "PowerControl_control_V0.0.1"
 				(path "/fdc4fe23-b2b8-4f72-9e43-96450059975e"
 					(reference "TP5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic_MountingPin:Conn_01x02_MountingPin")
-		(at 325.12 224.79 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9b2adccf-3bdb-48e9-8a47-2d7eb074ecac")
-		(property "Reference" "J20"
-			(at 323.85 222.25 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "CAN3"
-			(at 327.66 228.6 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical"
-			(at 325.12 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 325.12 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 325.12 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e4dd0e75-4640-4e7a-90e8-5cb69cb8d9dc")
-		)
-		(pin "2"
-			(uuid "4721c9a6-2315-40f9-84bd-7966806d7268")
-		)
-		(pin "MP"
-			(uuid "b9e0c4e2-7bb4-41a4-a1b8-d77caa18d7df")
-		)
-		(instances
-			(project "PowerControl_control_V0.0.1"
-				(path "/fdc4fe23-b2b8-4f72-9e43-96450059975e"
-					(reference "J20")
 					(unit 1)
 				)
 			)
@@ -26100,83 +26561,6 @@
 			(project "PowerControl_control_V0.0.1"
 				(path "/fdc4fe23-b2b8-4f72-9e43-96450059975e"
 					(reference "J18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 325.12 232.41 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ae065b6f-bd78-464c-9c23-394e8706666f")
-		(property "Reference" "#PWR069"
-			(at 325.12 238.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 321.31 233.68 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 325.12 232.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 325.12 232.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 325.12 232.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2360b391-6604-4956-b1e2-91af73882079")
-		)
-		(instances
-			(project "PowerControl_control_V0.0.1"
-				(path "/fdc4fe23-b2b8-4f72-9e43-96450059975e"
-					(reference "#PWR069")
 					(unit 1)
 				)
 			)
